@@ -1,0 +1,159 @@
+{
+  "manifestVersion": 2,
+  "id": "falcon-islands",
+  "name": "Falcon Islands for Orca",
+  "version": "0.1.0",
+  "description": "14 Falcon Relaxing-Eyes Islands palettes for the Orca interface, editor and terminal.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "light-green",
+        "title": "Falcon Islands Light Green",
+        "path": "themes/light-green.json"
+      },
+      {
+        "id": "light-green-contrast",
+        "title": "Falcon Islands Light Green Contrast",
+        "path": "themes/light-green-contrast.json"
+      },
+      {
+        "id": "light-celadon",
+        "title": "Falcon Islands Light Celadon",
+        "path": "themes/light-celadon.json"
+      },
+      {
+        "id": "light-bean-green",
+        "title": "Falcon Islands Light Bean Green",
+        "path": "themes/light-bean-green.json"
+      },
+      {
+        "id": "light-grey",
+        "title": "Falcon Islands Light Grey",
+        "path": "themes/light-grey.json"
+      },
+      {
+        "id": "light-pink",
+        "title": "Falcon Islands Light Pink",
+        "path": "themes/light-pink.json"
+      },
+      {
+        "id": "light-yellow",
+        "title": "Falcon Islands Light Yellow",
+        "path": "themes/light-yellow.json"
+      },
+      {
+        "id": "light-buff",
+        "title": "Falcon Islands Light Buff",
+        "path": "themes/light-buff.json"
+      },
+      {
+        "id": "dark",
+        "title": "Falcon Islands Dark",
+        "path": "themes/dark.json"
+      },
+      {
+        "id": "dark-darcula",
+        "title": "Falcon Islands Dark Darcula",
+        "path": "themes/dark-darcula.json"
+      },
+      {
+        "id": "dark-green",
+        "title": "Falcon Islands Dark Green",
+        "path": "themes/dark-green.json"
+      },
+      {
+        "id": "dark-blue",
+        "title": "Falcon Islands Dark Blue",
+        "path": "themes/dark-blue.json"
+      },
+      {
+        "id": "dark-violet",
+        "title": "Falcon Islands Dark Violet",
+        "path": "themes/dark-violet.json"
+      },
+      {
+        "id": "dark-coffee",
+        "title": "Falcon Islands Dark Coffee",
+        "path": "themes/dark-coffee.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "light-green",
+        "title": "Falcon Islands Light Green",
+        "path": "terminal/light-green.json"
+      },
+      {
+        "id": "light-green-contrast",
+        "title": "Falcon Islands Light Green Contrast",
+        "path": "terminal/light-green-contrast.json"
+      },
+      {
+        "id": "light-celadon",
+        "title": "Falcon Islands Light Celadon",
+        "path": "terminal/light-celadon.json"
+      },
+      {
+        "id": "light-bean-green",
+        "title": "Falcon Islands Light Bean Green",
+        "path": "terminal/light-bean-green.json"
+      },
+      {
+        "id": "light-grey",
+        "title": "Falcon Islands Light Grey",
+        "path": "terminal/light-grey.json"
+      },
+      {
+        "id": "light-pink",
+        "title": "Falcon Islands Light Pink",
+        "path": "terminal/light-pink.json"
+      },
+      {
+        "id": "light-yellow",
+        "title": "Falcon Islands Light Yellow",
+        "path": "terminal/light-yellow.json"
+      },
+      {
+        "id": "light-buff",
+        "title": "Falcon Islands Light Buff",
+        "path": "terminal/light-buff.json"
+      },
+      {
+        "id": "dark",
+        "title": "Falcon Islands Dark",
+        "path": "terminal/dark.json"
+      },
+      {
+        "id": "dark-darcula",
+        "title": "Falcon Islands Dark Darcula",
+        "path": "terminal/dark-darcula.json"
+      },
+      {
+        "id": "dark-green",
+        "title": "Falcon Islands Dark Green",
+        "path": "terminal/dark-green.json"
+      },
+      {
+        "id": "dark-blue",
+        "title": "Falcon Islands Dark Blue",
+        "path": "terminal/dark-blue.json"
+      },
+      {
+        "id": "dark-violet",
+        "title": "Falcon Islands Dark Violet",
+        "path": "terminal/dark-violet.json"
+      },
+      {
+        "id": "dark-coffee",
+        "title": "Falcon Islands Dark Coffee",
+        "path": "terminal/dark-coffee.json"
+      }
+    ]
+  },
+  "license": "MIT",
+  "capabilities": []
+}
